@@ -25,7 +25,7 @@ if ($manifest.description.Length -gt 250) { throw 'The description is longer tha
 
 $files = [ordered]@{
   'manifest.json' = 'package\manifest.json'; 'icon.png' = 'package\icon.png'
-  'README.md' = 'dist\build\README.md'; 'CHANGELOG.md' = 'CHANGELOG.md'
+  'README.md' = 'dist\build\README.md'; 'CHANGELOG.md' = 'CHANGELOG.md'; 'LICENSE' = 'LICENSE'
   "BepInEx/plugins/$name/$name.dll" = "dist\build\$name.dll"
 }
 $zip = "$PSScriptRoot\dist\thunderstore\$name-$version.zip"

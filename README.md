@@ -30,11 +30,16 @@ Use a mod manager (Thunderstore Mod Manager or r2modman) and start the game from
 
 By hand: install [BepInExPack IL2CPP](https://thunderstore.io/c/stage-tour/p/BepInEx/BepInExPack_IL2CPP/), then copy this package's `BepInEx` folder into the game's folder, next to `StageTour.exe`.
 
+## Reporting a problem
+
+Open an issue at https://github.com/matintosh/stage-tour-ultrawide-loading/issues. Say your screen's resolution and the mod's version, and add a picture of what looks wrong.
+
 ## Good to know
 
 - Tested in the game at 5120x1440 (32:9). On 21:9, the loading pictures were only checked outside the game, and the intro hasn't been checked.
 - If a game update breaks the mod, it switches itself off and you get the game's own look back.
 - This is a fan-made mod, not affiliated with RedOctane Games. The code was written with AI.
+- The code is on [GitHub](https://github.com/matintosh/stage-tour-ultrawide-loading), under the MIT license.
 <!-- github -->
 
 ## Building it yourself
