@@ -56,6 +56,8 @@ If the game isn't in Steam's default folder, create `local.props` next to this f
 </Project>
 ```
 
+If BepInEx came from a mod manager, also add `<BepInExDir>` there, with the path of the `BepInEx` folder in your profile.
+
 | Command | What it does |
 | --- | --- |
 | `dotnet build src -c Release` | Builds the mod and copies it into the game. Close the game first. |

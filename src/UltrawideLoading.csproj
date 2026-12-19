@@ -16,7 +16,8 @@
     <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
     <!-- Somewhere else? Put the path in local.props (see README.md) or pass -p:GameDir="D:\path\to\STAGE TOUR" -->
     <GameDir Condition="'$(GameDir)' == ''">C:\Program Files (x86)\Steam\steamapps\common\STAGE TOUR</GameDir>
-    <BepInExDir>$(GameDir)\BepInEx</BepInExDir>
+    <!-- BepInEx in a mod manager's profile? Set BepInExDir in local.props too -->
+    <BepInExDir Condition="'$(BepInExDir)' == ''">$(GameDir)\BepInEx</BepInExDir>
     <DefineConstants Condition="'$(Preview)' == 'true'">$(DefineConstants);PREVIEW</DefineConstants>
   </PropertyGroup>
 
