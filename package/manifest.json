@@ -1,6 +1,6 @@
 {
   "name": "UltrawideLoading",
-  "version_number": "1.1.0",
+  "version_number": "1.1.1",
   "website_url": "https://github.com/matintosh/stage-tour-ultrawide-loading",
   "description": "Shows the loading screens and the logo videos at startup whole on 21:9 and 32:9 monitors, instead of zoomed in and cropped, with soft sides in the same colours.",
   "dependencies": [

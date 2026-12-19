@@ -25,7 +25,7 @@ public class Plugin : BasePlugin
 {
     public const string Guid = "com.stagetourmod.ultrawideloading";
     public const string Name = "UltrawideLoading";
-    public const string Version = "1.1.0";
+    public const string Version = "1.1.1";
 
     internal static ManualLogSource Logger;
 
